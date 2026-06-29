@@ -28,8 +28,6 @@ const Hero: React.FC<HeroProps> = ({
           loop
           playsInline
           className="absolute inset-0 w-full h-full object-cover"
-          loading="eager"
-          fetchPriority="high"
         />
       ) : (
         <img
